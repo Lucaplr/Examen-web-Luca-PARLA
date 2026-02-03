@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supervision Réseau</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <header><h1>Supervision Réseau</h1></header>
+
+    <nav><a href="#serveurs">Serveurs</a>
+    <a href="#recherche">Recherche</a>
+    <a href="#ajouter">Ajouter</a></nav>
+
+    
+    <main>
+        <section id="serveurs">
+            
+        <article>
+            <p>Serveur Web</p>
+            <p>192.168.1.10</p>
+            <p>En ligne</p>
+            <button onclick="this.parentElement.remove()">Supprimer</button>
+        </article>
+
+        
+        <article>
+            <p>Serveur 1</p>
+            <p>192.168.1.11</p>
+            <p>En ligne</p>
+            <button onclick="this.parentElement.remove()">Supprimer</button>
+        </article>
+
+        
+        <article>
+            <p>Serveur 2</p>
+            <p>192.168.1.12</p>
+            <p>Hors ligne</p>
+            <button onclick="this.parentElement.remove()">Supprimer</button>
+        </article>
+
+        
+        <article>
+            <p>Serveur 3</p>
+            <p>192.168.1.13</p>
+            <p>En ligne</p>
+            <button onclick="this.parentElement.remove()">Supprimer</button>
+        </article>
+    </section>
+    
+    <br>
+    
+    
+    <button id="btn">Afficher / Masquer détails</button>
+    <div id="details">
+        <p>Détails réseau</p></div>
+
+    <br><br>
+    
+
+    <section id="recherche">
+        <input type="text" id="recherche">
+        <p id="resultat-recherche"></p></section>
+
+    <br>
+
+    
+    <section id="ajouter">
+        <input type="text" id="nom">
+        <input type="text" id="ip">
+        <button type="button" onclick="ajouterServeur()">Ajouter</button>
+
+    </section>
+</main>
+
+<footer>Luca PARLA 03/02/2026</footer>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
